@@ -11,7 +11,7 @@ A cross-platform Python script (**iPad / Browser, Windows, and macOS**) that pul
 Tap the **Open in Colab** button above (free Google account):
 1. Enter your Roblox **username**, **User ID**, or `jeremystudios.com/player/...` URL in the **`player`** box.
 2. *(Optional)* Check **`upload_existing_tracker`** to upload your previous `.xlsx` so your `Owned = Yes` checkmarks are kept.
-3. Tap the **▶ Play** button — your `<username>_tracker.xlsx` downloads straight to your iPad **Files** app (opens in Excel for iPad, Apple Numbers, or Google Sheets).
+3. Tap **`▷ Run all`** in the top toolbar (or the small **`▶`** circle next to `player`), and tap **Run anyway** if Google prompts you. Your `<username>_tracker.xlsx` downloads straight to your iPad **Files** app (opens in Excel for iPad, Apple Numbers, or Google Sheets).
 
 *(Prefer running natively on iPad? Install the free **a-Shell** app from the App Store and run `pip install openpyxl certifi`, then `curl -O https://raw.githubusercontent.com/bugdad4/miners-world-tracker/main/scrape_inventory.py`, then `python scrape_inventory.py YourUsername`.)*
 
